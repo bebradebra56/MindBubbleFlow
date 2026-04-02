@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+             xmlns:app="http://schemas.android.com/apk/res-auto"
+             android:id="@+id/mind_bubble_flow_graph"
+    app:startDestination="@id/mindBubbleFlowLoadFragment">
+
+    <fragment
+        android:id="@+id/mindBubbleFlowLoadFragment"
+        android:name="com.mindbf.bubblesflow.utg.presentation.ui.load.MindBubbleFlowLoadFragment"
+        android:label="MindBubbleFlowLoadFragment" >
+        <action
+            android:id="@+id/action_mindBubbleFlowLoadFragment_to_mindBubbleFlowV"
+            app:destination="@id/mindBubbleFlowV"
+            app:popUpTo="@id/mind_bubble_flow_graph"
+            app:popUpToInclusive="true" />
+    </fragment>
+    <fragment
+        android:id="@+id/mindBubbleFlowV"
+        android:name="com.mindbf.bubblesflow.utg.presentation.ui.view.MindBubbleFlowV"
+        android:label="MindBubbleFlowV" />
+</navigation>

@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/black"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/mindBubbleFlowBackground"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="centerCrop"
+        android:alpha="0.3"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/mind_bubble_flow_back" />
+
+
+    <androidx.constraintlayout.widget.Group
+        android:id="@+id/mindBubbleFlowLoadingGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:constraint_referenced_ids="mindBubbleFlowProgress, mindBubbleFlowProgressText" />
+
+    <androidx.constraintlayout.widget.Group
+        android:id="@+id/mindBubbleFlowStateGroup"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"
+        app:constraint_referenced_ids="mindBubbleFlowConnectionState" />
+
+    <ImageView
+        android:id="@+id/mindBubbleFlowProgressText"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_marginStart="45dp"
+        android:layout_marginEnd="55dp"
+        android:layout_marginBottom="12dp"
+        app:layout_constraintBottom_toTopOf="@+id/mindBubbleFlowProgress"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:srcCompat="@drawable/mind_bubble_flow_loadi" />
+
+    <ProgressBar
+        android:id="@+id/mindBubbleFlowProgress"
+        android:layout_width="131dp"
+        android:layout_height="129dp"
+        android:indeterminateTint="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.51"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.62" />
+
+
+    <ImageView
+        android:id="@+id/mindBubbleFlowConnectionState"
+        android:layout_width="0dp"
+        android:layout_height="265dp"
+        android:layout_marginStart="23dp"
+        android:layout_marginTop="2dp"
+        android:layout_marginEnd="31dp"
+        android:layout_marginBottom="1dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.31"
+        app:srcCompat="@drawable/mind_bubble_flow_state" />
+
+    <androidx.constraintlayout.widget.Group
+        android:id="@+id/mindBubbleFlowNotiGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:constraint_referenced_ids="mindBubbleFlowNotifText,mindBubbleFlowGrandButton,mindBubbleFlowSkipButton,mindBubbleFlowNotifText2,mindBubbleFlowNotiBack" />
+
+    <ImageView
+        android:id="@+id/mindBubbleFlowNotiBack"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="centerCrop"
+        app:layout_constraintBottom_toBottomOf="@+id/mindBubbleFlowBackground"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/mind_bubble_flow_portain" />
+
+
+    <TextView
+        android:id="@+id/mindBubbleFlowNotifText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="41dp"
+        android:layout_marginEnd="41dp"
+        android:layout_marginBottom="6dp"
+        android:fontFamily="@font/lalezar"
+        android:gravity="center"
+        android:shadowColor="@color/black"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:shadowRadius="5"
+        android:text="Allow notifications about bonuses and promos"
+        android:textColor="@color/white"
+        android:textSize="30sp"
+        app:layout_constraintBottom_toTopOf="@+id/mindBubbleFlowNotifText2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:lineHeight="35dp" />
+
+    <Button
+        android:id="@+id/mindBubbleFlowGrandButton"
+        android:layout_width="0dp"
+        android:layout_height="51dp"
+        android:layout_marginStart="31dp"
+        android:layout_marginEnd="32dp"
+        android:layout_marginBottom="1dp"
+        android:background="@drawable/mind_bubble_flow_btn"
+        android:fontFamily="@font/lalezar"
+        android:text="Yes, I Want Bonuses!"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toTopOf="@+id/mindBubbleFlowSkipButton"
+        app:layout_constraintEnd_toEndOf="@+id/mindBubbleFlowNotifText"
+        app:layout_constraintStart_toStartOf="@+id/mindBubbleFlowNotifText" />
+
+    <Button
+        android:id="@+id/mindBubbleFlowSkipButton"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="1dp"
+        android:layout_marginEnd="3dp"
+        android:layout_marginBottom="13dp"
+        android:background="@drawable/mind_bubble_flow_skip"
+        android:fontFamily="@font/lalezar"
+        android:gravity="center"
+        android:shadowColor="#00000000"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:shadowRadius="5"
+        android:text="Skip"
+        android:textColor="@color/black"
+        android:textSize="15sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/mindBubbleFlowGrandButton"
+        app:layout_constraintStart_toStartOf="@+id/mindBubbleFlowGrandButton" />
+
+
+    <TextView
+        android:id="@+id/mindBubbleFlowNotifText2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="63dp"
+        android:layout_marginEnd="60dp"
+        android:layout_marginBottom="12dp"
+        android:fontFamily="@font/lalezar"
+        android:gravity="center"
+        android:letterSpacing="0"
+        android:shadowColor="@color/black"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:shadowRadius="5"
+        android:text="Stay tuned with best offers from our casino"
+        android:textColor="#BEFFFFFF"
+
+        android:textSize="18sp"
+        app:layout_constraintBottom_toTopOf="@+id/mindBubbleFlowGrandButton"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.38"
+        app:layout_constraintStart_toStartOf="parent"
+        app:lineHeight="35dp" />
+</androidx.constraintlayout.widget.ConstraintLayout>
